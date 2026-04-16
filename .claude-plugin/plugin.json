@@ -1,0 +1,9 @@
+{
+  "name": "ick",
+  "description": "Quick negative feedback when Claude's output gives you the ick. Identifies the pattern, fixes it, and saves the preference so it never happens again.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tom Hill",
+    "email": "tom@hill.xyz"
+  }
+}
